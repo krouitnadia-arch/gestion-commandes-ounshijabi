@@ -1,5 +1,6 @@
 # Gestion des commandes — Ounshijabi
 
+
 Application web bilingue (français / arabe classique) pour gérer les commandes reçues sur **ounshijabi.com** (WooCommerce) : confirmation par WhatsApp, suivi des statuts, expédition (Sendit), et gestion du stock.
 
 ## Fonctionnalités
